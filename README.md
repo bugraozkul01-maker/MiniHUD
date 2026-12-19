@@ -4,6 +4,36 @@ A lightweight, portable (single `.exe`), anti-cheat-friendly performance overlay
 
 Built from scratch in C# using native Windows APIs — no installers, no external runtimes, no DLL injection, and no proprietary font files.
 
+<p align="center">
+  <img src="assets/screenshots/hud-ingame.png" alt="MiniHUD In-Game Horizontal Overlay" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/tab-metrics.png" alt="MiniHUD Settings UI - Metrics Tab" width="88%" />
+</p>
+
+---
+
+## Screenshots
+
+<details open>
+<summary><b>Click to expand / collapse full interface gallery</b></summary>
+
+| Performance & Automatic ETW Detection | Appearance, Sliders & Color Order |
+| :---: | :---: |
+| ![Performance Tab](assets/screenshots/tab-perf.png) | ![Appearance Tab](assets/screenshots/tab-visual.png) |
+
+| Profiles, Theme & Multi-Language (TR / EN / RU) | Hardware & Live Sensors (ADL / EMI / ETW) |
+| :---: | :---: |
+| ![Extras Tab](assets/screenshots/tab-extras.png) | ![Sensors Tab](assets/screenshots/tab-sensors.png) |
+
+<p align="center">
+  <b>Independent OpenGL Test Cube & In-Cube OSD</b><br/><br/>
+  <img src="assets/screenshots/test-cube.png" alt="MiniHUD Independent OpenGL Test Cube" width="68%" />
+</p>
+
+</details>
+
 ---
 
 ## Features
