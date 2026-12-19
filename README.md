@@ -1,5 +1,21 @@
 # MiniHUD
 
+<p align="center">
+  <a href="https://github.com/bugraozkul01-maker/MiniHUD/releases/latest">
+    <img src="https://img.shields.io/github/v/release/bugraozkul01-maker/MiniHUD?style=flat-square&color=1d93a1&label=Release" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/bugraozkul01-maker/MiniHUD/releases">
+    <img src="https://img.shields.io/github/downloads/bugraozkul01-maker/MiniHUD/total?style=flat-square&color=3fc486&label=Downloads" alt="Total Downloads" />
+  </a>
+  <a href="https://github.com/bugraozkul01-maker/MiniHUD/stargazers">
+    <img src="https://img.shields.io/github/stars/bugraozkul01-maker/MiniHUD?style=flat-square&color=facc15&label=Stars" alt="GitHub Stars" />
+  </a>
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-51b0ef?style=flat-square" alt="Platform Windows 10/11 x64" />
+  <a href="https://github.com/bugraozkul01-maker/MiniHUD/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/bugraozkul01-maker/MiniHUD?style=flat-square&color=64748b&label=License" alt="MIT License" />
+  </a>
+</p>
+
 A lightweight, portable (single `.exe`), anti-cheat-friendly performance overlay and configuration utility for **Windows x64**, inspired by [MangoHud](https://github.com/flightlessmango/MangoHud) and [MangoJuice](https://github.com/radiolamp/mangojuice).
 
 Built from scratch in C# using native Windows APIs — no installers, no external runtimes, no DLL injection, and no proprietary font files.
