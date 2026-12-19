@@ -1,0 +1,8 @@
+*.exe
+*.pdb
+*.png
+*.ini
+SHA256SUMS.txt
+.vs/
+bin/
+obj/
